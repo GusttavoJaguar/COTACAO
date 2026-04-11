@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotação</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid blue;
+            text-align: left;
+            padding: 8px;
+        }
+        th {
+            background-color: #b6babb;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">Cotação em tempo real
+    </h1>
+    {{ tabela_html | safe }}
+
+<br><br><br><br>
+<div align="center">
+    <img src="{{ url_for('static', filename='grafico.png') }}" alt="Imagem">
+</div>
+
+</body>
+</html>
