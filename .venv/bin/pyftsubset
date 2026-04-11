@@ -1,6 +1,4 @@
-#!/bin/sh
-'''exec' "/home/jaguar/Documentos/Projetos/Python/Web Scraping/.venv/bin/python3" "$0" "$@"
-' '''
+#!/home/jaguar/Documentos/Projetos/Python/AnaliseBolsa/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
